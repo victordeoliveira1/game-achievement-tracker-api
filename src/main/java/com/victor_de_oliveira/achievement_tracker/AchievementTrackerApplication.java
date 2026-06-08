@@ -1,0 +1,13 @@
+package com.victor_de_oliveira.achievement_tracker;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class AchievementTrackerApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(AchievementTrackerApplication.class, args);
+	}
+
+}
